@@ -4,7 +4,29 @@ import LabeledItem from '../LabeledItem.astro'
 
 <div class="space-y-20">
   <LabeledItem title="HTML">
-    <p class="text-sm text-zinc-600 dark:text-zinc-400">N/A</p>
+    <ul class="space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+      <li>Semantic markup</li>
+      <li>
+        Accessibility:{' '}
+        <a
+          rel="noopener noreferrer"
+          target="_blank"
+          href="https://www.w3.org/WAI/standards-guidelines/wcag/"
+          class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
+        >
+          WCAG
+        </a>
+        ,{' '}
+        <a
+          rel="noopener noreferrer"
+          target="_blank"
+          href="https://www.w3.org/standards/history/wai-aria-1.2/"
+          class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
+        >
+          ARIA
+        </a>
+      </li>
+    </ul>
   </LabeledItem>
 
   <LabeledItem title="CSS">
@@ -31,30 +53,44 @@ import LabeledItem from '../LabeledItem.astro'
           Flux-like architectures
         </a>
       </li>
-      <li>Functional programming (as far as JS goes)</li>
+      <li>
+        Pragmatic functional programming (immutability, pure functions, composition)
+      </li>
+      <li>
+        Schema validation (
+        <a
+          rel="noopener noreferrer"
+          target="_blank"
+          href="https://valibot.dev/"
+          class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
+        >
+          Valibot
+        </a>
+        )
+      </li>
+      <li>
+        State machines (
+        <a
+          rel="noopener noreferrer"
+          target="_blank"
+          href="https://xstate.js.org/docs/"
+          class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
+        >
+          XState
+        </a>
+        ,
+        <a
+          rel="noopener noreferrer"
+          target="_blank"
+          href="https://thisrobot.life/"
+          class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
+        >
+          {' '}
+          Robot
+        </a>
+        )
+      </li>
     </ul>
-    <p class="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-      State machines (
-      <a
-        rel="noopener noreferrer"
-        target="_blank"
-        href="https://xstate.js.org/docs/"
-        class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
-      >
-        XState
-      </a>
-      ,
-      <a
-        rel="noopener noreferrer"
-        target="_blank"
-        href="https://thisrobot.life/"
-        class="text-violet-600 hover:text-violet-700 transition dark:text-violet-400 dark:hover:text-violet-300 underline"
-      >
-        {' '}
-        Robot
-      </a>
-      )
-    </p>
   </LabeledItem>
 
   <LabeledItem title="Libs / Frameworks">
@@ -151,6 +187,13 @@ import LabeledItem from '../LabeledItem.astro'
         </a>
       </li>
       <li>Playwright</li>
+    </ul>
+  </LabeledItem>
+
+  <LabeledItem title="AI">
+    <ul class="space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+      <li>Claude Code, T3 Code (parallel agent workflows)</li>
+      <li>Team AI harness: shared skills, rules, project context</li>
     </ul>
   </LabeledItem>
 
