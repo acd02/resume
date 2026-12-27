@@ -7,6 +7,7 @@ import Play from '@lucide/astro/icons/play'
 import Code from '@lucide/astro/icons/code-xml'
 import Zap from '@lucide/astro/icons/zap'
 import Mail from '@lucide/astro/icons/mail'
+import BriefcaseBusiness from '@lucide/astro/icons/briefcase-business'
 
 const siteUrl = new URL('/', Astro.site).href
 
@@ -18,10 +19,12 @@ const jsonLd = {
     '@type': 'Person',
     '@id': `${siteUrl}#person`,
     name: 'Alexandre Cadiot',
+    alternateName: ['acd02', 'Alex Cadiot'],
     jobTitle: 'Staff Frontend Engineer',
     worksFor: {
       '@type': 'Organization',
       name: 'leboncoin',
+      alternateName: ['LBC'],
       url: 'https://www.leboncoin.fr',
     },
     url: siteUrl,
@@ -36,6 +39,7 @@ const jsonLd = {
       'Design systems',
       'Web accessibility',
       'TypeScript',
+      'React',
       'CSS',
       'Tailwind CSS',
       'Context engineering',
@@ -73,7 +77,7 @@ const jsonLd = {
           <li class="flex">
             <a
               href="https://github.com/acd02"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer me"
               target="_blank"
               class="group flex items-center text-sm font-medium text-zinc-800 transition hover:text-violet-700 dark:text-zinc-200 dark:hover:text-violet-700"
             >
@@ -90,6 +94,17 @@ const jsonLd = {
             >
               <Zap size={24} class="flex-none" />
               <span class="ml-4">StackBlitz</span>
+            </a>
+          </li>
+          <li class="mt-4 flex">
+            <a
+              href="https://www.linkedin.com/in/alexcadiot/"
+              rel="noopener noreferrer me"
+              target="_blank"
+              class="group flex items-center text-sm font-medium text-zinc-800 transition hover:text-violet-700 dark:text-zinc-200 dark:hover:text-violet-700"
+            >
+              <BriefcaseBusiness size={24} class="flex-none" />
+              <span class="ml-4">LinkedIn</span>
             </a>
           </li>
           <li class="mt-8 flex border-t border-zinc-100 pt-8 dark:border-zinc-700/40">
