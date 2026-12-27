@@ -7,12 +7,49 @@ import Play from '@lucide/astro/icons/play'
 import Code from '@lucide/astro/icons/code-xml'
 import Zap from '@lucide/astro/icons/zap'
 import Mail from '@lucide/astro/icons/mail'
+
+const siteUrl = new URL('/', Astro.site).href
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: siteUrl,
+  mainEntity: {
+    '@type': 'Person',
+    '@id': `${siteUrl}#person`,
+    name: 'Alexandre Cadiot',
+    jobTitle: 'Staff Frontend Engineer',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'leboncoin',
+      url: 'https://www.leboncoin.fr',
+    },
+    url: siteUrl,
+    email: 'mailto:alex.acd02@gmail.com',
+    sameAs: [
+      'https://www.linkedin.com/in/alexcadiot/',
+      'https://github.com/acd02',
+      'https://stackblitz.com/@acd02',
+    ],
+    knowsAbout: [
+      'Frontend engineering',
+      'Design systems',
+      'Web accessibility',
+      'TypeScript',
+      'CSS',
+      'Tailwind CSS',
+      'Context engineering',
+      'AI-assisted software development',
+    ],
+  },
+}
 ---
 
 <Layout
   title="Alexandre Cadiot — Staff Frontend Engineer"
   description="Staff Frontend Engineer specialising in accessible, maintainable UIs and design systems."
 >
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
   <Container class="mt-16 sm:mt-32">
     <div class="grid grid-cols-1 gap-y-16 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-12">
       <div class="lg:order-first lg:row-span-2">

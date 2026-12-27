@@ -44,6 +44,8 @@ const skipToContentClasses = [
     <meta name="twitter:title" content={title} />
     {description && <meta name="twitter:description" content={description} />}
 
+    <slot name="head" />
+
     <ClientRouter />
   </head>
   <body class="flex h-full bg-white sm:bg-zinc-50 dark:bg-zinc-900 sm:dark:bg-black">
